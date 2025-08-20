@@ -16,6 +16,7 @@ export class IsPasswordsMatchingConstraint
 	}
 
 	public defaultMessage(validationArguments?: ValidationArguments) {
+		console.log(validationArguments)
 		return 'Пароли не совпадают'
 	}
 }

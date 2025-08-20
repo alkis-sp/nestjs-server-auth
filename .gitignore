@@ -39,3 +39,7 @@ lerna-debug.log*
 
 # PRISMA
 __generated__
+
+# DATA
+postgres_data
+redis_data
